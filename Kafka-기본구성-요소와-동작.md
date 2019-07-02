@@ -38,4 +38,5 @@ kafka의 topic은 partation이라는 단위로 쪼개어져 클러스터의 각 
 ![](https://t1.daumcdn.net/cfile/tistory/213CA13D5509180234)
 위의 그림은 하나의 topic이 3개의 partiation에 분산되어 순차적으로 저장되는 모습을 보여주고 있다.
 
-각 partition은 0부터 1씩 증가는 offset값을 메시지에 부여하는데 이 값은 partition내에서 메시지를 식별하는 ID로 사용된다. Offset값은 partition마다 별도로 관리되므로 메시지를 식별할 때는 partition번호와 offset 값을 함께 사용한다.
+각 partition은 0부터 1씩 증가는 offset값을 메시지에 부여하는데 이 값은 partition내에서 메시지를 식별하는 ID로 사용된다. 
+Offset값은 partition마다 별도로 관리되므로 메시지를 식별할 때는 partition번호와 offset 값을 함께 사용한다.
