@@ -42,6 +42,6 @@ kafka의 topic은 partation이라는 단위로 쪼개어져 클러스터의 각 
 Offset값은 partition마다 별도로 관리되므로 메시지를 식별할 때는 partition번호와 offset 값을 함께 사용한다.
 
 <h2> Partition의 복제</h2>
-kafka에서는 고가용성을 위하여 각 partition을 복제하여 클러스터에 분산시킬 수 있다. 아래의 그림은 해당 topic의 replication factor를 3으로 설정한 상태의 클러스터이다. 각 partition들은 3개의 replica를 가지며 R0, R1, R2로 표시되어 있다.
+kafka에서는 고가용성을 위하여 각 partition을 복제하여 클러스터에 분산시킬 수 있다. 아래의 그림은 해당 topic의 replication factor를 3으로 설정한 상태의 클러스터이다. 각 partition들은 3개의 replica를 가지며 R0, R1, R2로 표시되어 있다.<br />
 ![](https://t1.daumcdn.net/cfile/tistory/2655FB425509181D07)
 
