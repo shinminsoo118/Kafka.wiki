@@ -46,3 +46,6 @@ kafka에서는 고가용성을 위하여 각 partition을 복제하여 클러스
 
 ![](https://t1.daumcdn.net/cfile/tistory/2655FB425509181D07)
 
+Replication factor를 N으로 설정할 경우 N개의 replica는 1개의 leader와 N-1개의 follower로 구성된다. 위의 그림에서는 각 partition마다 하나의 leader가 존재하며 2개의 follower(푸른색)가 존재한다.<br />
+
+각 partition factor에 대한 읽기와 쓰기는 모두 leader에서 이루어지며, follower는 단순히 leader를 복제하기만 한다. 만약 leader에 장애가 발생할 경우 follower 중 하나가 새로운 leader가 된다. kafka의 복제 모델인 ISR 모델를 가진 topic f개의 장애까지 버틸 수 있도록 한다.
