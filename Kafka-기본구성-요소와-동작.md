@@ -34,3 +34,5 @@
 
 <h2> Topic과 Partition</h2>
 kafka의 topic은 partation이라는 단위로 쪼개어져 클러스터의 각 서버들에 분산되어 저장되고, 고가용성을 위하여 복제 설정을 할 경우 이 또한 partition 단위로 각 서버들에 분산되어 복제되고 장애가 발생하면 partition 단위로 fail over가 수행된다.
+
+![](https://t1.daumcdn.net/cfile/tistory/213CA13D5509180234)
